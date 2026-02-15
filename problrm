@@ -1,0 +1,7 @@
+#1 Oldest of 3 ages
+a= int(input("Age 1: "))
+b=int(input("Age 2: "))
+c=int(input("Age 3: "))
+print("oldest:",max(a,b,c))
+
+#
